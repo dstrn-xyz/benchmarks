@@ -1,0 +1,37 @@
+{
+  "name": "@dstrn/benchmarks",
+  "version": "0.21.0",
+  "private": true,
+  "type": "module",
+  "description": "standalone benchmark suite for dframework",
+  "scripts": {
+    "setup": "node scripts/setup.js",
+    "bench": "node --expose-gc src/lib/runner.js",
+    "compare": "node scripts/compare.js",
+    "graphs": "node scripts/graphs.js",
+    "verify:headers": "node scripts/verify_header_parity.js",
+    "verify:ssr": "node scripts/verify_ssr_parity.js"
+  },
+  "keywords": [
+    "benchmark",
+    "dframework",
+    "performance"
+  ],
+  "author": "dstrn",
+  "license": "Apache-2.0",
+  "devDependencies": {
+    "@hono/node-server": "^2.0.5",
+    "@marko/compiler": "^5.42.15",
+    "chartjs-node-canvas": "^4.1.6",
+    "express": "^5.2.1",
+    "fastify": "^5.8.5",
+    "h3": "^2.0.1-rc.22",
+    "hono": "^4.12.25",
+    "hyper-express": "^6.17.3",
+    "marko": "^5.39.48",
+    "next": "^15.2.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "uWebSockets.js": "github:uNetworking/uWebSockets.js#v20.51.0"
+  }
+}

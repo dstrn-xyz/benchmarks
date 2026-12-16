@@ -1,0 +1,9 @@
+.vscode/
+node_modules/
+framework-source/
+outputs/
+public/
+storage/
+logs/
+.DS_Store
+**/.DS_Store
